@@ -1,117 +1,148 @@
 
-<!-- ANIMATED PROFILE -->
+<!-- SHIVA SATHVIK — GITHUB PROFILE -->
+
+<!-- HERO -->
 
 <div align="center">
 
-<img src="./contrib-heatmap.svg" width="100%" alt="Shiva's animated GitHub contributions" />
-
-<br>
-
-<table>
-  <tr>
-    <td width="50%" align="center" valign="top">
-      <img src="./shiva-ascii.svg" width="100%" alt="Shiva Sathvik ASCII portrait" />
-    </td>
-    <td width="50%" align="center" valign="top">
-      <img src="./stats.svg" width="100%" alt="Shiva's GitHub statistics" />
-    </td>
-  </tr>
-</table>
+  <img src="./cards/hero.svg"
+       width="100%"
+       alt="Shiva Sathvik — Software Engineering, Security and Systems" />
 
 </div>
 
-<!-- END ANIMATED PROFILE -->
+I build software to understand what happens beneath the interface:
+how data moves, where trust boundaries sit, and what a system does
+when things go wrong.
 
-# Shiva Sathvik
+My interests span software engineering, applied cybersecurity,
+Linux systems, and tools that make complex behavior easier to inspect.
 
-**Software engineering · Security · Systems**
+[GitHub](https://github.com/shivasathvik44) ·
+[Email](mailto:posanishiva6@gmail.com)
 
-<sub>Computer Science undergraduate · Class of 2027 · Hyderabad, India</sub>
+<!-- TECHNICAL IDENTITY -->
 
-I build software to understand what happens beneath the interface: how data moves, where trust boundaries sit, and what a system does when things go wrong.
+<div align="center">
 
-My work spans Python and TypeScript applications, applied security, and Linux systems. Lately, I've been spending more time on encryption, detection engineering, and tools that make complex behavior easier to inspect.
+  <img src="./cards/identity.svg"
+       width="100%"
+       alt="Software engineering, applied cybersecurity and Linux systems" />
 
-[GitHub](https://github.com/shivasathvik44) · [Email](mailto:posanishiva6@gmail.com)
-
----
+</div>
 
 ## Selected work
 
-### 01 / [VaultSync](https://github.com/shivasathvik44/pswdMngr)
+<!-- VAULTSYNC -->
 
-**A password manager built around client-side encryption.**
+<a href="https://github.com/shivasathvik44/pswdMngr">
+  <img src="./cards/vaultsync.svg"
+       width="100%"
+       alt="VaultSync — Client-side encrypted password manager" />
+</a>
 
-A self-hosted project with a FastAPI backend, a Fedora desktop client, and a native Android client. The central design decision is to separate account authentication from the password that protects the vault.
+A self-hosted password manager featuring Argon2id, AES-256-GCM,
+encrypted vault synchronization, a Fedora desktop client,
+and a native Android client.
 
-- Uses **Argon2id**, **AES-256-GCM**, and key wrapping to protect encrypted vault records.
-- Implements account sessions, encrypted-record APIs, and synchronization infrastructure.
-- Builds toward offline access and cross-device workflows with **PySide6** and **Kotlin** clients.
+<sub>Active development · Cross-device validation and synchronization testing are ongoing.</sub>
 
-`Python` · `FastAPI` · `PySide6` · `Kotlin` · `SQLite` · `Cryptography`
+<br>
 
-[Explore the code and architecture →](https://github.com/shivasathvik44/pswdMngr)
+<!-- SENTINELFORGE -->
 
-<sub>Active development · Android device validation and end-to-end synchronization testing are ongoing.</sub>
+<a href="https://github.com/shivasathvik44/SOC-PROJECT">
+  <img src="./cards/sentinelforge.svg"
+       width="100%"
+       alt="SentinelForge — Linux security operations platform" />
+</a>
 
----
+A Linux-native security operations platform that transforms
+host telemetry into detections, correlated incidents,
+and evidence-driven investigations using eBPF and MITRE ATT&CK.
 
-### 02 / [SentinelForge](https://github.com/shivasathvik44/SOC-PROJECT)
+<br>
 
-**From Linux activity to security incidents you can investigate.**
+<!-- URL-PD -->
 
-A self-hosted security operations platform that collects host telemetry, detects suspicious behavior, and turns related alerts into incident timelines with supporting evidence.
+<a href="https://github.com/shivasathvik44/URL-PD">
+  <img src="./cards/url-pd.svg"
+       width="100%"
+       alt="URL-PD — Evidence-based phishing URL detection" />
+</a>
 
-- Normalizes Linux authentication logs and **eBPF** process/network telemetry.
-- Maps detections to **MITRE ATT&CK** and correlates alerts into incidents.
-- Includes an investigation dashboard, human-approved containment actions, and synthetic detection validation.
-
-`Python` · `Linux` · `eBPF` · `SQLite` · `Detection Engineering`
-
-[Explore the project →](https://github.com/shivasathvik44/SOC-PROJECT)
-
----
-
-### 03 / [URL-PD](https://github.com/shivasathvik44/URL-PD)
-
-**Phishing URL detection with reasons, not just a score.**
-
-A layered URL-analysis tool that combines quick structural checks, domain intelligence, machine learning, and optional page-content analysis to explain why a URL may be suspicious.
-
-- Examines URL structure alongside **DNS, RDAP/WHOIS, and TLS** signals.
-- Uses a **Random Forest** classifier, with optional local LLM-assisted analysis.
-- Produces evidence-based results, including an **uncertain** outcome when signals are inconclusive.
-
-`Python` · `Machine Learning` · `DNS` · `TLS` · `Threat Analysis`
-
-[Explore the project →](https://github.com/shivasathvik44/URL-PD)
-
----
+A layered phishing detection tool combining URL structure,
+domain intelligence, machine learning, and optional
+LLM-assisted analysis, with an uncertain outcome
+when evidence is inconclusive.
 
 ## Other work
 
-**[CyberShield](https://github.com/shivasathvik44/cybershield44)** — A full-stack security dashboard for vulnerability intelligence, IP reputation checks, and threat investigation. `React` · `TypeScript` · `Node.js` · `PostgreSQL`
+<!-- CYBERSHIELD -->
 
-**[AFOW](https://github.com/shivasathvik44/AFOW)** — A Python file organizer with dry-run previews, undo support, and collision-safe handling. `Python` · `Flask` · `Pytest`
+<a href="https://github.com/shivasathvik44/cybershield44">
+  <img src="./cards/cybershield.svg"
+       width="100%"
+       alt="CyberShield — Threat intelligence dashboard" />
+</a>
 
----
+<br>
+
+<!-- AFOW -->
+
+<a href="https://github.com/shivasathvik44/AFOW">
+  <img src="./cards/afow.svg"
+       width="100%"
+       alt="AFOW — File organization and automation" />
+</a>
+
+## Development activity
+
+<div align="center">
+
+  <img src="./cards/contributions.svg"
+       width="100%"
+       alt="GitHub contribution heatmap" />
+
+  <br>
+
+  <img src="./cards/activity.svg"
+       width="100%"
+       alt="GitHub contribution statistics and monthly activity" />
+
+</div>
 
 ## Toolbox
 
 | Area | Technologies |
 | :--- | :--- |
-| **Languages** | Python, TypeScript, JavaScript, C, C++, Bash |
-| **Applications** | FastAPI, React, Node.js, Express, Flask, PySide6 |
-| **Data** | SQLite, PostgreSQL |
-| **Systems & workflow** | Fedora Linux, Docker, Git, GitHub Actions, Pytest |
-| **Security** | Authentication, applied cryptography, network analysis, threat detection |
+| Languages | Python, TypeScript, JavaScript, C, C++, Bash |
+| Applications | FastAPI, React, Node.js, Express, Flask, PySide6 |
+| Databases | SQLite, PostgreSQL |
+| Systems | Fedora Linux, Docker, Git, GitHub Actions |
+| Security | Authentication, applied cryptography, network analysis, threat detection |
+| Testing | Pytest |
 
 ## Currently exploring
 
-Linux internals, networking, systems programming, and lower-level observability. I'm interested in the boundary between building a system and understanding whether it behaves the way we think it does.
+Linux internals, networking, systems programming,
+and lower-level observability.
+
+I'm interested in the boundary between building a system
+and understanding whether it behaves the way we think it does.
 
 ---
 
-<sub>Build. Break. Understand. Secure.</sub>
+<div align="center">
 
-<sub>[GitHub](https://github.com/shivasathvik44) · [Get in touch](mailto:posanishiva6@gmail.com)</sub>
+  <sub>BUILD. BREAK. UNDERSTAND. SECURE.</sub>
+
+  <br>
+
+  <sub>
+    <a href="https://github.com/shivasathvik44">GitHub</a>
+    ·
+    <a href="mailto:posanishiva6@gmail.com">Get in touch</a>
+  </sub>
+
+</div>
