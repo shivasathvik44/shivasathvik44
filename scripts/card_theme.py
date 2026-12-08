@@ -27,12 +27,12 @@ WHITE = "#FFFFFF"
 # Contribution heatmap colours
 
 HEATMAP = [
-    "#DEDFD3",
-    "#CEDACA",
-    "#A3C0AA",
-    "#638D77",
-    "#345E50",
-    "#204638",
+    "#DEDFD3",  # No contributions
+    "#729B85",  # 1-5 contributions
+    "#638E79",  # 6-15 contributions
+    "#547F6C",  # 16-30 contributions
+    "#456F5E",  # 31-50 contributions
+    "#345E50",  # 51+ contributions
 ]
 
 # Typography
