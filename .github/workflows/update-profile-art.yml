@@ -1,35 +1,31 @@
-
 name: Update GitHub Profile Art
 
 on:
   schedule:
     - cron: '17 4,16 * * *'
-
   workflow_dispatch:
 
 permissions:
   contents: write
 
+# Every dispatch ref publishes to main, so all writers share this group.
 concurrency:
-  group: profile-art-${{ github.ref }}
+  group: profile-art-${{ github.repository }}
   cancel-in-progress: false
 
 jobs:
-
   update-profile:
-
     runs-on: ubuntu-latest
-
     timeout-minutes: 10
-
     steps:
-
       - name: Checkout repository
         uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 0
 
       - name: Set up Python
         uses: actions/setup-python@v5
-
         with:
           python-version: '3.11'
 
@@ -39,35 +35,10 @@ jobs:
             requests==2.32.3 \
             beautifulsoup4==4.12.3
 
-      - name: Refresh contribution data
+      - name: Test profile publishing and concurrent updates
+        run: python -m unittest discover -s tests -v
 
+      - name: Refresh, validate and publish profile art
         env:
-          GH_PROFILE_USER: shivasathvik44
-
-        run: python scripts/fetch_contributions.py
-
-      - name: Generate and validate profile cards
-
-        run: python scripts/render_all.py
-
-      - name: Commit updated profile assets
-
-        run: |
-          git config user.name "github-actions[bot]"
-
-          git config user.email \
-            "41898282+github-actions[bot]@users.noreply.github.com"
-
-          git add data/contributions.json cards/
-
-          if ! git diff --cached --quiet; then
-
-            git commit -m "chore: refresh animated profile"
-
-            git push
-
-          else
-
-            echo "No profile changes detected"
-
-          fi
+          GH_PROFILE_USER: ${{ github.repository_owner }}
+        run: python scripts/publish_profile.py --branch main --attempts 3

@@ -171,7 +171,7 @@
                      0.100s
                      steps(1,end)
                      0.550s">
-            52
+            62
         </text>
         
         <text class="count-frame"
@@ -183,7 +183,7 @@
                      0.100s
                      steps(1,end)
                      0.650s">
-            96
+            114
         </text>
         
         <text class="count-frame"
@@ -195,7 +195,7 @@
                      0.100s
                      steps(1,end)
                      0.750s">
-            131
+            156
         </text>
         
         <text class="count-frame"
@@ -207,7 +207,7 @@
                      0.100s
                      steps(1,end)
                      0.850s">
-            160
+            190
         </text>
         
         <text class="count-frame"
@@ -219,7 +219,7 @@
                      0.100s
                      steps(1,end)
                      0.950s">
-            182
+            216
         </text>
         
         <text class="count-frame"
@@ -231,7 +231,7 @@
                      0.100s
                      steps(1,end)
                      1.050s">
-            199
+            236
         </text>
         
         <text class="count-frame"
@@ -243,7 +243,7 @@
                      0.100s
                      steps(1,end)
                      1.150s">
-            211
+            250
         </text>
         
         <text class="count-frame"
@@ -255,7 +255,7 @@
                      0.100s
                      steps(1,end)
                      1.250s">
-            219
+            260
         </text>
         
         <text class="count-frame"
@@ -267,7 +267,7 @@
                      0.100s
                      steps(1,end)
                      1.350s">
-            223
+            266
         </text>
         
         <text class="count-frame"
@@ -279,7 +279,7 @@
                      0.100s
                      steps(1,end)
                      1.450s">
-            226
+            269
         </text>
         
         <text class="count-frame"
@@ -291,7 +291,7 @@
                      0.100s
                      steps(1,end)
                      1.550s">
-            227
+            270
         </text>
         
     <text class="count-final"
@@ -301,7 +301,7 @@
           fill="#345E50"
           style="animation:count-final
                  1.650s steps(1,end) both">
-        227
+        270
     </text>
     
 
@@ -347,7 +347,7 @@
                      0.100s
                      steps(1,end)
                      0.700s">
-            15
+            20
         </text>
         
         <text class="count-frame"
@@ -359,7 +359,7 @@
                      0.100s
                      steps(1,end)
                      0.800s">
-            28
+            36
         </text>
         
         <text class="count-frame"
@@ -371,7 +371,7 @@
                      0.100s
                      steps(1,end)
                      0.900s">
-            39
+            50
         </text>
         
         <text class="count-frame"
@@ -383,7 +383,7 @@
                      0.100s
                      steps(1,end)
                      1.000s">
-            47
+            61
         </text>
         
         <text class="count-frame"
@@ -395,7 +395,7 @@
                      0.100s
                      steps(1,end)
                      1.100s">
-            54
+            69
         </text>
         
         <text class="count-frame"
@@ -407,7 +407,7 @@
                      0.100s
                      steps(1,end)
                      1.200s">
-            59
+            75
         </text>
         
         <text class="count-frame"
@@ -419,7 +419,7 @@
                      0.100s
                      steps(1,end)
                      1.300s">
-            62
+            80
         </text>
         
         <text class="count-frame"
@@ -431,7 +431,7 @@
                      0.100s
                      steps(1,end)
                      1.400s">
-            65
+            83
         </text>
         
         <text class="count-frame"
@@ -443,7 +443,7 @@
                      0.100s
                      steps(1,end)
                      1.500s">
-            66
+            85
         </text>
         
         <text class="count-frame"
@@ -455,7 +455,7 @@
                      0.100s
                      steps(1,end)
                      1.600s">
-            67
+            86
         </text>
         
         <text class="count-frame"
@@ -467,7 +467,7 @@
                      0.100s
                      steps(1,end)
                      1.700s">
-            67
+            86
         </text>
         
     <text class="count-final"
@@ -477,7 +477,7 @@
           fill="#345E50"
           style="animation:count-final
                  1.800s steps(1,end) both">
-        67
+        86
     </text>
     
 
@@ -523,7 +523,7 @@
                      0.100s
                      steps(1,end)
                      0.850s">
-            6
+            7
         </text>
         
         <text class="count-frame"
@@ -535,7 +535,7 @@
                      0.100s
                      steps(1,end)
                      0.950s">
-            11
+            13
         </text>
         
         <text class="count-frame"
@@ -547,18 +547,6 @@
                      0.100s
                      steps(1,end)
                      1.050s">
-            14
-        </text>
-        
-        <text class="count-frame"
-              x="440" y="149"
-              font-family="Instrument Serif, Georgia, serif"
-              font-size="39"
-              fill="#345E50"
-              style="animation:count-frame
-                     0.100s
-                     steps(1,end)
-                     1.150s">
             18
         </text>
         
@@ -570,19 +558,7 @@
               style="animation:count-frame
                      0.100s
                      steps(1,end)
-                     1.250s">
-            20
-        </text>
-        
-        <text class="count-frame"
-              x="440" y="149"
-              font-family="Instrument Serif, Georgia, serif"
-              font-size="39"
-              fill="#345E50"
-              style="animation:count-frame
-                     0.100s
-                     steps(1,end)
-                     1.350s">
+                     1.150s">
             22
         </text>
         
@@ -594,8 +570,32 @@
               style="animation:count-frame
                      0.100s
                      steps(1,end)
+                     1.250s">
+            25
+        </text>
+        
+        <text class="count-frame"
+              x="440" y="149"
+              font-family="Instrument Serif, Georgia, serif"
+              font-size="39"
+              fill="#345E50"
+              style="animation:count-frame
+                     0.100s
+                     steps(1,end)
+                     1.350s">
+            27
+        </text>
+        
+        <text class="count-frame"
+              x="440" y="149"
+              font-family="Instrument Serif, Georgia, serif"
+              font-size="39"
+              fill="#345E50"
+              style="animation:count-frame
+                     0.100s
+                     steps(1,end)
                      1.450s">
-            23
+            29
         </text>
         
         <text class="count-frame"
@@ -607,7 +607,7 @@
                      0.100s
                      steps(1,end)
                      1.550s">
-            24
+            30
         </text>
         
         <text class="count-frame"
@@ -619,7 +619,7 @@
                      0.100s
                      steps(1,end)
                      1.650s">
-            25
+            31
         </text>
         
         <text class="count-frame"
@@ -631,7 +631,7 @@
                      0.100s
                      steps(1,end)
                      1.750s">
-            25
+            31
         </text>
         
         <text class="count-frame"
@@ -643,7 +643,7 @@
                      0.100s
                      steps(1,end)
                      1.850s">
-            25
+            31
         </text>
         
     <text class="count-final"
@@ -653,7 +653,7 @@
           fill="#345E50"
           style="animation:count-final
                  1.950s steps(1,end) both">
-        25
+        31
     </text>
     
 
@@ -699,7 +699,7 @@
                      0.100s
                      steps(1,end)
                      1.000s">
-            0.8
+            0.7
         </text>
         
         <text class="count-frame"
@@ -711,7 +711,7 @@
                      0.100s
                      steps(1,end)
                      1.100s">
-            1.4
+            1.3
         </text>
         
         <text class="count-frame"
@@ -723,7 +723,7 @@
                      0.100s
                      steps(1,end)
                      1.200s">
-            2.0
+            1.8
         </text>
         
         <text class="count-frame"
@@ -735,7 +735,7 @@
                      0.100s
                      steps(1,end)
                      1.300s">
-            2.4
+            2.2
         </text>
         
         <text class="count-frame"
@@ -747,7 +747,7 @@
                      0.100s
                      steps(1,end)
                      1.400s">
-            2.7
+            2.5
         </text>
         
         <text class="count-frame"
@@ -759,7 +759,7 @@
                      0.100s
                      steps(1,end)
                      1.500s">
-            3.0
+            2.7
         </text>
         
         <text class="count-frame"
@@ -771,7 +771,7 @@
                      0.100s
                      steps(1,end)
                      1.600s">
-            3.2
+            2.9
         </text>
         
         <text class="count-frame"
@@ -783,7 +783,7 @@
                      0.100s
                      steps(1,end)
                      1.700s">
-            3.3
+            3.0
         </text>
         
         <text class="count-frame"
@@ -795,7 +795,7 @@
                      0.100s
                      steps(1,end)
                      1.800s">
-            3.3
+            3.1
         </text>
         
         <text class="count-frame"
@@ -807,7 +807,7 @@
                      0.100s
                      steps(1,end)
                      1.900s">
-            3.4
+            3.1
         </text>
         
         <text class="count-frame"
@@ -819,7 +819,7 @@
                      0.100s
                      steps(1,end)
                      2.000s">
-            3.4
+            3.1
         </text>
         
     <text class="count-final"
@@ -829,7 +829,7 @@
           fill="#345E50"
           style="animation:count-final
                  2.100s steps(1,end) both">
-        3.4
+        3.1
     </text>
     
 
@@ -878,7 +878,7 @@
               font-family="JetBrains Mono, Consolas, monospace"
               font-size="9"
               fill="#626B60">
-            20
+            50
         </text>
 
         
@@ -893,7 +893,7 @@
               font-family="JetBrains Mono, Consolas, monospace"
               font-size="9"
               fill="#626B60">
-            40
+            100
         </text>
 
         
@@ -908,7 +908,7 @@
               font-family="JetBrains Mono, Consolas, monospace"
               font-size="9"
               fill="#626B60">
-            60
+            150
         </text>
 
         
@@ -935,9 +935,9 @@
 
             <rect class="bar"
                   x="185.19"
-                  y="322.50"
+                  y="325.20"
                   width="38.08"
-                  height="4.50"
+                  height="1.80"
                   rx="3"
                   fill="#A3C0AA"
                   style="animation-delay:1.14s">
@@ -951,7 +951,7 @@
 
             <text class="fade"
                   x="204.23"
-                  y="315.50"
+                  y="318.20"
                   text-anchor="middle"
                   font-family="JetBrains Mono, Consolas, monospace"
                   font-size="9"
@@ -974,9 +974,9 @@
 
             <rect class="bar"
                   x="242.88"
-                  y="258.00"
+                  y="299.40"
                   width="38.08"
-                  height="69.00"
+                  height="27.60"
                   rx="3"
                   fill="#A3C0AA"
                   style="animation-delay:1.21s">
@@ -990,7 +990,7 @@
 
             <text class="fade"
                   x="261.92"
-                  y="251.00"
+                  y="292.40"
                   text-anchor="middle"
                   font-family="JetBrains Mono, Consolas, monospace"
                   font-size="9"
@@ -1023,9 +1023,9 @@
 
             <rect class="bar"
                   x="358.27"
-                  y="316.50"
+                  y="322.80"
                   width="38.08"
-                  height="10.50"
+                  height="4.20"
                   rx="3"
                   fill="#A3C0AA"
                   style="animation-delay:1.35s">
@@ -1039,7 +1039,7 @@
 
             <text class="fade"
                   x="377.31"
-                  y="309.50"
+                  y="315.80"
                   text-anchor="middle"
                   font-family="JetBrains Mono, Consolas, monospace"
                   font-size="9"
@@ -1062,9 +1062,9 @@
 
             <rect class="bar"
                   x="415.96"
-                  y="324.00"
+                  y="325.80"
                   width="38.08"
-                  height="3.00"
+                  height="1.20"
                   rx="3"
                   fill="#A3C0AA"
                   style="animation-delay:1.42s">
@@ -1078,7 +1078,7 @@
 
             <text class="fade"
                   x="435.00"
-                  y="317.00"
+                  y="318.80"
                   text-anchor="middle"
                   font-family="JetBrains Mono, Consolas, monospace"
                   font-size="9"
@@ -1111,9 +1111,9 @@
 
             <rect class="bar"
                   x="531.35"
-                  y="322.50"
+                  y="325.20"
                   width="38.08"
-                  height="4.50"
+                  height="1.80"
                   rx="3"
                   fill="#A3C0AA"
                   style="animation-delay:1.56s">
@@ -1127,7 +1127,7 @@
 
             <text class="fade"
                   x="550.38"
-                  y="315.50"
+                  y="318.20"
                   text-anchor="middle"
                   font-family="JetBrains Mono, Consolas, monospace"
                   font-size="9"
@@ -1150,9 +1150,9 @@
 
             <rect class="bar"
                   x="589.04"
-                  y="309.00"
+                  y="319.80"
                   width="38.08"
-                  height="18.00"
+                  height="7.20"
                   rx="3"
                   fill="#A3C0AA"
                   style="animation-delay:1.63s">
@@ -1166,7 +1166,7 @@
 
             <text class="fade"
                   x="608.08"
-                  y="302.00"
+                  y="312.80"
                   text-anchor="middle"
                   font-family="JetBrains Mono, Consolas, monospace"
                   font-size="9"
@@ -1189,9 +1189,9 @@
 
             <rect class="bar"
                   x="646.73"
-                  y="243.00"
+                  y="293.40"
                   width="38.08"
-                  height="84.00"
+                  height="33.60"
                   rx="3"
                   fill="#A3C0AA"
                   style="animation-delay:1.70s">
@@ -1205,7 +1205,7 @@
 
             <text class="fade"
                   x="665.77"
-                  y="236.00"
+                  y="286.40"
                   text-anchor="middle"
                   font-family="JetBrains Mono, Consolas, monospace"
                   font-size="9"
@@ -1228,11 +1228,11 @@
 
             <rect class="bar"
                   x="704.42"
-                  y="237.00"
+                  y="291.00"
                   width="38.08"
-                  height="90.00"
+                  height="36.00"
                   rx="3"
-                  fill="#345E50"
+                  fill="#A3C0AA"
                   style="animation-delay:1.77s">
 
                 <title>
@@ -1244,7 +1244,7 @@
 
             <text class="fade"
                   x="723.46"
-                  y="230.00"
+                  y="284.00"
                   text-anchor="middle"
                   font-family="JetBrains Mono, Consolas, monospace"
                   font-size="9"
@@ -1267,29 +1267,29 @@
 
             <rect class="bar"
                   x="762.12"
-                  y="270.00"
+                  y="278.40"
                   width="38.08"
-                  height="57.00"
+                  height="48.60"
                   rx="3"
-                  fill="#A3C0AA"
+                  fill="#345E50"
                   style="animation-delay:1.84s">
 
                 <title>
                     December 2026:
-                    38 contributions
+                    81 contributions
                 </title>
 
             </rect>
 
             <text class="fade"
                   x="781.15"
-                  y="263.00"
+                  y="271.40"
                   text-anchor="middle"
                   font-family="JetBrains Mono, Consolas, monospace"
                   font-size="9"
                   fill="#345E50"
                   style="animation-delay:2.64s">
-                38
+                81
             </text>
 
             
